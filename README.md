@@ -1,2 +1,2 @@
 # APK_MACCELLI
-apk
+apk release
